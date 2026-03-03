@@ -18,5 +18,5 @@ for i in range(len(random_numbers)):
         # replace it with its negative counterpart
         random_numbers[i] = -random_numbers[i]
 
-# print final listt
+# print final listtt
 print(random_numbers)
