@@ -10,5 +10,6 @@ def days_passed(birthday):
             total_days += 366
         else:
             total_days += 365
-            
+
     return total_days
+print(days_passed("24-09-2006"))
